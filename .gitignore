@@ -1,0 +1,25 @@
+# Third-party toolchain (re-downloadable; see README "Building")
+tools/*
+!tools/verify-hook.sh
+
+# Build output
+xposed/build/
+work/
+
+# Signing keys -- never commit
+*.keystore
+*.jks
+/root/.ssh/
+
+# Third-party jars
+xposed/libs/*.jar
+
+# Binaries. Note in particular that Google Voice APKs, Google's init_boot.img
+# and any patched build of Google Voice are proprietary Google software and
+# must not be redistributed.
+*.apk
+*.img
+*.zip
+*.rvp
+*.dex
+*.class
